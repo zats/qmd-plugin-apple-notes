@@ -1,0 +1,20 @@
+{
+  "name": "qmd-apple-notes-plugin",
+  "version": "0.1.0",
+  "description": "QMD plugin for ingesting Apple Notes",
+  "type": "module",
+  "bin": {
+    "qmd-plugin-apple-notes": "./qmd-plugin-apple-notes"
+  },
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "license": "MIT"
+}
